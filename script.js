@@ -3,7 +3,7 @@ function addTask() {
     const taskText = taskInput.value.trim();
 
     if (taskText === '') {
-        alert('Please enter a task');
+        alert('PLease Kripya krke Form fill kre');
         return;
     }
 
@@ -16,7 +16,7 @@ function addTask() {
 
     // Complete button
     const completeButton = document.createElement('button');
-    completeButton.innerHTML = '✔'; // Green checkmark icon
+    completeButton.innerHTML = '&#9629'; // Green checkmark icon
     completeButton.onclick = () => {
         taskSpan.classList.toggle('completed');
     };
